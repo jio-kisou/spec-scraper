@@ -1,7 +1,7 @@
 [project]
 name = "spec-scraper"
 version = "0.1.0"
-description = "Add your description here"
+description = "Scrape washing machine specifications from Panasonic comparison table"
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = ["beautifulsoup4"]

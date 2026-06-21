@@ -13,3 +13,8 @@ wheels/
 /sample/**
 !/sample/**/
 !/sample/**/.gitkeep
+
+# Output Data
+/output/**
+!/output/**/
+!/output/**/.gitkeep
